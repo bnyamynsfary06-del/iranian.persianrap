@@ -1,23 +1,75 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iranian Persian Rap | رپ فارسی | هیپ‌هاپ ایرانی</title>
+  <meta name="description" content="مرجع رپ فارسی، اخبار، آهنگ‌های جدید، موزیک ویدیوهای هیپ‌هاپ ایرانی"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    :root { --primary: #ff2d55; --dark: #111; --light: #f8f9fa; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: system-ui, sans-serif; background:#000; color:#eee; line-height:1.6; }
+    header { background: linear-gradient(to bottom, #1a1a1a, #000); padding: 2rem 1rem; text-align:center; border-bottom: 4px solid var(--primary); }
+    h1 { font-size: 3.5rem; margin-bottom: 0.5rem; color: var(--primary); text-shadow: 0 0 20px rgba(255,45,85,0.6); }
+    .tagline { font-size: 1.4rem; opacity: 0.9; margin: 1rem 0; }
+    nav { margin: 1.5rem 0; }
+    nav a { color: white; margin: 0 1.2rem; text-decoration: none; font-weight: bold; transition: 0.3s; }
+    nav a:hover { color: var(--primary); }
+    .container { max-width: 1200px; margin: 3rem auto; padding: 0 1rem; }
+    .track-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+    .track-card { background: #1a1a1a; border-radius: 12px; overflow: hidden; box-shadow: 0 8px 30px rgba(0,0,0,0.7); transition: transform 0.3s; }
+    .track-card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(255,45,85,0.3); }
+    .track-img { height: 220px; background: #333; display: flex; align-items: center; justify-content: center; font-size: 4rem; color: var(--primary); }
+    .track-info { padding: 1.5rem; }
+    .track-title { font-size: 1.5rem; margin-bottom: 0.8rem; color: white; }
+    .btn { display: inline-block; background: var(--primary); color: white; padding: 0.7rem 1.5rem; border-radius: 50px; text-decoration: none; }
+    .btn:hover { background: #d91e4a; }
+    footer { text-align: center; padding: 3rem 1rem; background: #0a0a0a; border-top: 1px solid #333; margin-top: 4rem; }
+  </style>
+</head>
+<body>
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+<header>
+  <h1>IranianPersianRap</h1>
+  <p class="tagline">صدای واقعی خیابون • رپ فارسی • هیپ‌هاپ ایرانی 🔥🎤</p>
+  <nav>
+    <a href="#tracks">آهنگ‌های جدید</a>
+    <a href="#">اخبار</a>
+    <a href="#">موزیک ویدیو</a>
+    <a href="#">تماس</a>
+  </nav>
+</header>
 
-   1. Definitions.
+<div class="container" id="tracks">
+  <h2 style="text-align:center; color:var(--primary);">ترک‌های داغ ۱۴۰۴–۱۴۰۵</h2>
+  <div class="track-grid">
+    <div class="track-card">
+      <div class="track-img"><i class="fas fa-music"></i></div>
+      <div class="track-info">
+        <h3 class="track-title">سوراخ موش</h3>
+        <p class="track-artist">توماج صالحی</p>
+        <a href="https://www.youtube.com/results?search_query=toomaj+soorakh+moosh" target="_blank" class="btn">بشنو</a>
+      </div>
+    </div>
+    <!-- کارت‌های دیگه رو خودت اضافه کن یا تغییر بده -->
+    <div class="track-card">
+      <div class="track-img"><i class="fas fa-headphones"></i></div>
+      <div class="track-info">
+        <h3 class="track-title">جنگل آسفالت</h3>
+        <p class="track-artist">هیچکس</p>
+        <a href="https://www.youtube.com/results?search_query=hichkas+jangle+asfalt" target="_blank" class="btn">بشنو</a>
+      </div>
+    </div>
+  </div>
+</div>
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+<footer>
+  <p>© ۱۴۰۴ IranianPersianRap • ساخته شده با عشق به رپ فارسی</p>
+</footer>
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
-
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+</body>
+</html>      otherwise, or (ii) ownership of fifty percent (50%) or more of the
       outstanding shares, or (iii) beneficial ownership of such entity.
 
       "You" (or "Your") shall mean an individual or Legal Entity
